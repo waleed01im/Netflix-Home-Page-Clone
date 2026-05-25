@@ -1,0 +1,367 @@
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "DM Sans", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+
+        body {
+            
+            background-color: black;
+            color: white;
+        }
+
+        .navbar {
+            background-image: url(bg1.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 650px;
+            box-shadow: 0 0 20px 1000px inset #00000072;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .nav img {
+            height: 50px;
+            width: 155px;
+            position: relative;
+            left: 145px;
+            top: 20px;
+        }
+
+        .nav button {
+            position: relative;
+            top: 27px;
+            right: 165px;
+            height: 32px;
+            width: 76px;
+            border: none;
+            border-radius: 5px;
+            background-color: #E50914;
+            color: white;
+            font-size: 14px;
+            font-family: "DM Sans";
+            font-weight: bold;
+            transition: .5s ease;
+        }
+
+        .nav button:hover {
+            background-color: #b90a13;
+        }
+
+        .text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 575px;
+        }
+
+        .text h1 {
+            font-size: 58px;
+            width: 600px;
+        }
+
+        .hh {
+            padding-left: 95px;
+            padding-bottom: 20px;
+        }
+
+        .text h2 {
+            font-size: 20px;
+            padding-right: 80px;
+            margin-bottom: 20px;
+        }
+
+        .text p {
+            padding-right: 45px;
+            padding-top: 25px;
+        }
+
+        .btn {
+            margin-top: 15px;
+            margin-right: 50px;
+        }
+
+        .btn input {
+            height: 29px;
+            width: 350px;
+            padding: 12px;
+            outline: none;
+            color: white;
+            font-size: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.527);
+            border-radius: 3px;
+            background-color: rgba(0, 0, 0, 0.309);
+        }
+        .btn input:focus{
+            border: 1px solid white;
+        }
+
+        .btn button {
+            height: 55px;
+            width: 200px;
+            border-radius: 3px;
+            border: none;
+            background-color: #E50914;
+            color: white;
+            font-family: "DM Sans";
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px;
+            margin-left: 5px;
+            transition: .3s;
+        }
+
+        .btn button:hover {
+            background-color: #b90a13;
+        }
+
+        .trend-box {
+            margin-top: 35px;
+            position: relative;
+        }
+
+        .heading1 h2 {
+            position: relative;
+            left: 130px;
+            top: 20px;
+            width: 250px;
+            font-size: 26px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            margin: 20px;
+        }
+
+        .card1 {
+            background: url(1.jpg);
+        }
+
+        .card2 {
+            background: url(2.jpg);
+        }
+
+        .card3 {
+            background: url(3.jpg);
+            background-size: cover;
+        }
+
+        .card4 {
+            background: url(4.jpg);
+            background-size: cover;
+        }
+
+        .card5 {
+            background: url(5.jpg);
+            background-size: cover;
+        }
+
+        .card {
+            height: 235px;
+            width: 175px;
+            border: 1px solid black;
+            border-radius: 12px;
+            margin: 20px;
+            font-size: 60px;
+            position: relative;
+            transition: .3s ease all;
+        }
+
+        .card h1 {
+            position: relative;
+            top: 91px;
+            left: -20px;
+            color: black;
+            -webkit-text-stroke: 1px white;
+        }
+
+        .card:hover {
+            transform: scale(1.052);
+            border: 1px solid #6565658b;
+        }
+
+        .trend-box2 {
+            margin-top: 35px;
+            position: relative;
+        }
+
+        .heading2 {
+            position: relative;
+            left: 130px;
+            top: 20px;
+            width: 450px;
+            font-size: 16px;
+        }
+
+        .boxes {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .box {
+            height: 300px;
+            width: 260px;
+            background: linear-gradient(180deg, #26084a, #2f1f30);
+            margin: 10px;
+            border-radius: 12px;
+
+        }
+
+        .box h2 {
+            font-size: 27px;
+            padding: 15px 0;
+            padding-top: 20px;
+            padding-left: 15px;
+            padding-right: 5px;
+        }
+
+        .box p {
+            color: rgba(255, 255, 255, 0.654);
+            padding-left: 15px;
+            padding-right: 5px;
+        }
+        .qns{
+            margin-top: 30px;
+            position: relative;
+        }
+        .qns h2{
+         position: relative;
+            left: 130px;
+            top: 27px;
+            width: 450px;
+            font-size: 24px;   
+        }
+        .qns-1{
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .ques{
+            width:950px;
+            height: 30px;
+            font-size: 25px;
+            display: flex;
+            justify-content: space-between;
+            background-color: #53535397;
+            margin: 5px;
+            padding: 20px;
+            margin-right: 85px;
+        }
+        .ques:hover{
+            background-color: #79797997;
+        }
+        .text1{
+            display: flex;
+            justify-content: center;
+        }
+        .text1 p {
+            margin-top: 50px;
+        }
+        .btn1 {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+        }
+        .btn1 input {
+            height: 29px;
+            width: 550px;
+            padding: 12px;
+            outline: none;
+            color: white;
+            font-size: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.527);
+            border-radius: 3px;
+            background-color: rgba(0, 0, 0, 0.309);
+        }
+        .btn1 input:focus{
+            border: 1px solid white;
+        }
+
+        .btn1 button {
+            height: 55px;
+            width: 250px;
+            border-radius: 3px;
+            border: none;
+            background-color: #E50914;
+            color: white;
+            font-family: "DM Sans";
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px;
+            margin-left: 5px;
+            transition: .3s;
+        }
+
+        .btn1 button:hover {
+            background-color: #b90a13;
+        }
+        .contnt{
+            position: relative;
+        
+        }
+        .contnt p a{
+            color:rgba(255, 255, 255, 0.654) ;
+        position: relative;
+            left: 130px;
+            top: 87px;
+            width: 450px;   
+           
+        }
+        .lng{
+            margin-top: 35px;
+            position: relative;
+        }
+        #lngug {
+            position: relative;
+            left: 130px;
+            top: 85px;
+        }
+        select{
+            width: 110px;
+            height: 30px;
+            background-color: rgba(70, 70, 70, 0.18);
+            border: 1px solid white;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        option{
+            border-radius: 5px;
+        }
+        .end{
+            margin: 35px 0px;
+            position: relative;
+        }
+        .end span{
+            color:rgba(255, 255, 255, 0.654) ;
+        position: relative;
+            left: 130px;
+            top: 87px; 
+        }
+        .end1{
+            margin: 35px 0px;
+            position: relative;
+            margin-bottom: 200px;
+        }
+        .end1 span{
+         
+            color:rgba(255, 255, 255, 0.654) ;
+        position: relative;
+            left: 130px;
+            top: 87px;
+            font-size: 14px;
+        }
+        .end1 span a{
+            color: rgb(68,142,244);
+        }
